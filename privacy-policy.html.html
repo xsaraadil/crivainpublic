@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سياسة الخصوصية - كاتبك الإلكتروني</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #018786 0%, #00a5a4 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .language-switcher {
+            max-width: 1000px;
+            margin: 0 auto 20px auto;
+            display: flex;
+            justify-content: flex-end;
+            gap: 10px;
+        }
+        
+        .lang-btn {
+            background: white;
+            color: #018786;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .lang-btn:hover {
+            background: #018786;
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .lang-btn.active {
+            background: #018786;
+            color: white;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            overflow: hidden;
+            animation: slideIn 0.5s ease;
+        }
+        
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .header {
+            background: #018786;
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+        
+        .header .date {
+            margin-top: 15px;
+            font-size: 0.9em;
+            background: rgba(255,255,255,0.2);
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 20px;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        .section {
+            margin-bottom: 30px;
+            border-bottom: 1px solid #e0e0e0;
+            padding-bottom: 20px;
+        }
+        
+        .section:last-child {
+            border-bottom: none;
+        }
+        
+        .section h2 {
+            color: #018786;
+            font-size: 1.6em;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .section h2 .emoji {
+            font-size: 1.2em;
+        }
+        
+        .section p {
+            color: #555;
+            line-height: 1.8;
+            font-size: 1.1em;
+            margin-bottom: 10px;
+        }
+        
+        .section ul {
+            list-style: none;
+            padding-right: 20px;
+        }
+        
+        .section ul li {
+            color: #555;
+            line-height: 1.8;
+            font-size: 1.1em;
+            margin-bottom: 8px;
+            position: relative;
+            padding-right: 25px;
+        }
+        
+        .section ul li::before {
+            content: "✓";
+            color: #018786;
+            position: absolute;
+            right: 0;
+            font-weight: bold;
+        }
+        
+        .highlight-box {
+            background: #e0f2f1;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        
+        .highlight-box p {
+            margin: 0;
+            color: #018786;
+            font-weight: bold;
+        }
+        
+        .footer {
+            background: #f5f5f5;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .footer p {
+            color: #777;
+            line-height: 1.8;
+        }
+        
+        .footer a {
+            color: #018786;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+        .footer a:hover {
+            text-decoration: underline;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #018786;
+        }
+        
+        .badge {
+            background: #018786;
+            color: white;
+            padding: 3px 10px;
+            border-radius: 15px;
+            font-size: 0.8em;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="language-switcher">
+        <button class="lang-btn active" onclick="showArabic()">🇸🇦 العربية</button>
+        <button class="lang-btn" onclick="showFrench()">🇫🇷 Français</button>
+    </div>
+
+    <!-- النسخة العربية -->
+    <div id="arabic-content" class="container">
+        <div class="header">
+            <h1>سياسة الخصوصية</h1>
+            <p>تطبيق كاتبك الإلكتروني</p>
+            <div class="date">آخر تحديث: 25 فبراير 2026</div>
+        </div>
+        
+        <div class="content">
+            <div class="section">
+                <h2><span class="emoji">👋</span> مرحباً بك</h2>
+                <p>نحن في <strong>كاتبك الإلكتروني</strong> نقدر خصوصيتك ونحرص على حمايتها. هذه السياسة تشرح كيفية تعاملنا مع معلوماتك عند استخدام تطبيقنا.</p>
+                <div class="highlight-box">
+                    <p>🔐 ملخص سريع: نحن لا نجمع أي بيانات شخصية عنك على الإطلاق!</p>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2><span class="emoji">📊</span> البيانات التي نجمعها</h2>
+                <p><strong>لا نجمع أي بيانات شخصية</strong>. تطبيقنا مصمم ليعمل دون الحاجة إلى جمع أي معلومات عنك، مثل:</p>
+                <ul>
+                    <li>❌ الاسم أو عنوان البريد الإلكتروني</li>
+                    <li>❌ موقعك الجغرافي</li>
+                    <li>❌ جهات الاتصال الخاصة بك</li>
+                    <li>❌ الصور أو ملفات الوسائط</li>
+                    <li>❌ سجل الاستخدام أو التصفح</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2><span class="emoji">🔔</span> الأذونات المطلوبة</h2>
+                <p>يطلب تطبيقنا بعض الأذونات لتقديم الخدمة، وهي:</p>
+                <ul>
+                    <li><strong>الإشعارات (POST_NOTIFICATIONS):</strong> لإعلامك عند اكتمال تحميل المستندات. هذه الإشعارات محلية بالكامل ولا ترسل أي بيانات لخوادمنا.</li>
+                    <li><strong>الإنترنت (INTERNET):</strong> لعرض المحتوى من موقع molhaka.com الإلكتروني.</li>
+                </ul>
+                <p>يمكنك رفض هذه الأذونات، وسيظل التطبيق يعمل مع فقدان بعض الميزات.</p>
+            </div>
+            
+            <div class="section">
+                <h2><span class="emoji">📱</span> ميزات التطبيق</h2>
+                <p>يوفر تطبيقك الإلكتروني الميزات التالية:</p>
+                <ul>
+                    <li>✓ عرض وفتح المستندات (PDF, Word, PowerPoint)</li>
+                    <li>✓ تحميل المستندات إلى جهازك</li>
+                    <li>✓ عرض محتوى من موقع molhaka.com عبر WebView</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2><span class="emoji">🌐</span> المحتوى الخارجي</h2>
+                <p>تطبيقنا يعرض محتوى من موقع <strong>molhaka.com</strong> عبر WebView. هذا الموقع الخارجي له سياسة خصوصية خاصة به، ونحن لا نتحكم في محتواه أو ممارساته. ننصحك بمراجعة سياسة الخصوصية الخاصة بهم.</p>
+            </div>
+            
+            <div class="section">
+                <h2><span class="emoji">📢</span> الإعلانات</h2>
+                <p>قد يعرض تطبيقنا إعلانات من جهات خارجية. هذه الإعلانات قد تستخدم ملفات تعريف الارتباط (cookies) لجمع معلومات غير شخصية لتقديم إعلانات مناسبة. نحن لا نشارك أي بيانات شخصية مع المعلنين لأنه ببساطة ليس لدينا أي بيانات لنشاركها!</p>
+            </div>
+            
+            <div class="section">
+                <h2><span class="emoji">🔒</span> حماية البيانات</h2>
+                <p>نظراً لأننا لا نجمع أي بيانات، فإننا لا نحتاج إلى تطبيق إجراءات أمنية معقدة. جميع عملياتك تتم محلياً على جهازك.</p>
+            </div>
+            
+            <div class="section">
+                <h2><span class="emoji">📧</span> الاتصال بنا</h2>
+                <p>إذا كان لديك أي استفسار حول سياسة الخصوصية، يمكنك التواصل معنا عبر:</p>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span>📧</span>
+                        <a href="mailto:sarasami19942@gmail.com">sarasami19942@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <span>👤</span>
+                        <span>ADIL AH</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2><span class="emoji">⚖️</span> التحديثات</h2>
+                <p>قد نقوم بتحديث سياسة الخصوصية هذه من وقت لآخر. سنقوم بإشعارك بأي تغييرات عبر تحديث التطبيق. ننصحك بمراجعة هذه الصفحة دورياً.</p>
+                <p>آخر تحديث: <strong>25 فبراير 2026</strong></p>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>© 2026 كاتبك الإلكتروني. جميع الحقوق محفوظة.</p>
+            <p>تم التطوير بواسطة <strong>ADIL AH</strong></p>
+        </div>
+    </div>
+
+    <!-- النسخة الفرنسية -->
+    <div id="french-content" class="container" style="display: none;">
+        <div class="header">
+            <h1>Politique de Confidentialité</h1>
+            <p>Application Kâtibouk Al-Iliktroni</p>
+            <div class="date">Dernière mise à jour: 25 Février 2026</div>
+        </div>
+        
+        <div class="content">
+            <div class="section">
+                <h2><span class="emoji">👋</span> Bienvenue</h2>
+                <p>Chez <strong>Kâtibouk Al-Iliktroni</strong>, nous respectons votre vie privée. Cette politique explique comment nous traitons vos informations lorsque vous utilisez notre application.</p>
+                <div class="highlight-box">
+                    <p>🔐 Résumé: Nous ne collectons aucune donnée personnelle!</p>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2><span class="emoji">📊</span> Données collectées</h2>
+                <p><strong>Aucune donnée personnelle n'est collectée</strong>. Notre application est conçue pour fonctionner sans collecter d'informations vous concernant, telles que:</p>
+                <ul>
+                    <li>❌ Nom ou adresse email</li>
+                    <li>❌ Localisation géographique</li>
+                    <li>❌ Contacts</li>
+                    <li>❌ Photos ou médias</li>
+                    <li>❌ Historique d'utilisation</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2><span class="emoji">🔔</span> Permissions requises</h2>
+                <p>Notre application demande certaines permissions pour fonctionner:</p>
+                <ul>
+                    <li><strong>Notifications (POST_NOTIFICATIONS):</strong> Pour vous informer lorsque le téléchargement de documents est terminé. Ces notifications sont locales et n'envoient aucune donnée à nos serveurs.</li>
+                    <li><strong>Internet (INTERNET):</strong> Pour afficher le contenu du site molhaka.com.</li>
+                </ul>
+                <p>Vous pouvez refuser ces permissions, l'application continuera à fonctionner mais certaines fonctionnalités seront limitées.</p>
+            </div>
+            
+            <div class="section">
+                <h2><span class="emoji">📱</span> Fonctionnalités</h2>
+                <p>Notre application offre les fonctionnalités suivantes:</p>
+                <ul>
+                    <li>✓ Affichage et ouverture de documents (PDF, Word, PowerPoint)</li>
+                    <li>✓ Téléchargement de documents sur votre appareil</li>
+                    <li>✓ Affichage de contenu du site molhaka.com via WebView</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2><span class="emoji">🌐</span> Contenu externe</h2>
+                <p>Notre application affiche du contenu du site <strong>molhaka.com</strong> via WebView. Ce site externe a sa propre politique de confidentialité et nous ne contrôlons pas son contenu.</p>
+            </div>
+            
+            <div class="section">
+                <h2><span class="emoji">📢</span> Publicités</h2>
+                <p>Notre application peut afficher des publicités tierces. Ces publicités peuvent utiliser des cookies pour collecter des informations non personnelles afin de fournir des publicités pertinentes. Nous ne partageons aucune donnée personnelle avec les annonceurs car nous n'en collectons tout simplement pas!</p>
+            </div>
+            
+            <div class="section">
+                <h2><span class="emoji">🔒</span> Protection des données</h2>
+                <p>Comme nous ne collectons aucune donnée, nous n'avons pas besoin de mesures de sécurité complexes. Toutes vos opérations sont locales sur votre appareil.</p>
+            </div>
+            
+            <div class="section">
+                <h2><span class="emoji">📧</span> Contact</h2>
+                <p>Pour toute question concernant cette politique de confidentialité, contactez-nous:</p>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span>📧</span>
+                        <a href="mailto:sarasami19942@gmail.com">sarasami19942@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <span>👤</span>
+                        <span>ADIL AH</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2><span class="emoji">⚖️</span> Mises à jour</h2>
+                <p>Nous pouvons mettre à jour cette politique de temps à autre. Les modifications vous seront notifiées via les mises à jour de l'application.</p>
+                <p>Dernière mise à jour: <strong>25 Février 2026</strong></p>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>© 2026 Kâtibouk Al-Iliktroni. Tous droits réservés.</p>
+            <p>Développé par <strong>ADIL AH</strong></p>
+        </div>
+    </div>
+
+    <script>
+        function showArabic() {
+            document.getElementById('arabic-content').style.display = 'block';
+            document.getElementById('french-content').style.display = 'none';
+            document.querySelectorAll('.lang-btn')[0].classList.add('active');
+            document.querySelectorAll('.lang-btn')[1].classList.remove('active');
+        }
+        
+        function showFrench() {
+            document.getElementById('arabic-content').style.display = 'none';
+            document.getElementById('french-content').style.display = 'block';
+            document.querySelectorAll('.lang-btn')[0].classList.remove('active');
+            document.querySelectorAll('.lang-btn')[1].classList.add('active');
+        }
+    </script>
+</body>
+</html>

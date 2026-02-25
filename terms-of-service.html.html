@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شروط الخدمة - كاتبك الإلكتروني</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #018786 0%, #00a5a4 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .language-switcher {
+            max-width: 1000px;
+            margin: 0 auto 20px auto;
+            display: flex;
+            justify-content: flex-end;
+            gap: 10px;
+        }
+        
+        .lang-btn {
+            background: white;
+            color: #018786;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .lang-btn:hover {
+            background: #018786;
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .lang-btn.active {
+            background: #018786;
+            color: white;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            overflow: hidden;
+            animation: slideIn 0.5s ease;
+        }
+        
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .header {
+            background: #018786;
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+        
+        .header .date {
+            margin-top: 15px;
+            font-size: 0.9em;
+            background: rgba(255,255,255,0.2);
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 20px;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        .section {
+            margin-bottom: 30px;
+            border-bottom: 1px solid #e0e0e0;
+            padding-bottom: 20px;
+        }
+        
+        .section:last-child {
+            border-bottom: none;
+        }
+        
+        .section h2 {
+            color: #018786;
+            font-size: 1.6em;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .section h2 .emoji {
+            font-size: 1.2em;
+        }
+        
+        .section p {
+            color: #555;
+            line-height: 1.8;
+            font-size: 1.1em;
+            margin-bottom: 10px;
+        }
+        
+        .section ul {
+            list-style: none;
+            padding-right: 20px;
+        }
+        
+        .section ul li {
+            color: #555;
+            line-height: 1.8;
+            font-size: 1.1em;
+            margin-bottom: 8px;
+            position: relative;
+            padding-right: 25px;
+        }
+        
+        .section ul li::before {
+            content: "✓";
+            color: #018786;
+            position: absolute;
+            right: 0;
+            font-weight: bold;
+        }
+        
+        .warning-box {
+            background: #fff3e0;
+            border-right: 4px solid #ff9800;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+        }
+        
+        .warning-box p {
+            margin: 0;
+            color: #e65100;
+        }
+        
+        .footer {
+            background: #f5f5f5;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .footer p {
+            color: #777;
+            line-height: 1.8;
+        }
+        
+        .footer a {
+            color: #018786;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+        .footer a:hover {
+            text-decoration: underline;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #018786;
+        }
+    </style>
+</head>
+<body>
+    <div class="language-switcher">
+        <button class="lang-btn active" onclick="showArabic()">🇸🇦 العربية</button>
+        <button class="lang-btn" onclick="showFrench()">🇫🇷 Français</button>
+    </div>
+
+    <!-- النسخة العربية -->
+    <div id="arabic-content" class="container">
+        <div class="header">
+            <h1>شروط الخدمة</h1>
+            <p>تطبيق كاتبك الإلكتروني</p>
+            <div class="date">آخر تحديث: 25 فبراير 2026</div>
+        </div>
+        
+        <div class="content">
+            <div class="section">
+                <h2><span class="emoji">📋</span> قبول الشروط</h2>
+                <p>باستخدامك لتطبيق <strong>كاتبك الإلكتروني</strong>، فإنك توافق على هذه الشروط. إذا كنت لا توافق على أي جزء من هذه الشروط، يرجى عدم استخدام التطبيق.</p>
+            </div>
+            
+            <div class="section">
+                <h2><span class="emoji">📱</span> وصف الخدمة</h2>
+                <p>تطبيق كاتبك الإلكتروني هو تطبيق يوفر:</p>
+                <ul>
+                    <li>نماذج وصيغ قانونية جاهزة</li>
+                    <li>إمكانية عرض وفتح مستندات PDF و Word و PowerPoint</li>
+                    <li>تحميل المستندات إلى جهازك</li>
+                    <li>عرض محتوى من موقع molhaka.com عبر WebView</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2><span class="emoji">👤</span> حسابات المستخدمين</h2>
+                <p>تطبيقنا <strong>لا يتطلب إنشاء حساب</strong> ولا يجمع أي معلومات شخصية. يمكنك استخدام جميع الميزات دون الحاجة إلى تسجيل الدخول.</p>
+            </div>
+            
+            <div class="section">
+                <h2><span class="emoji">📄</span> المحتوى والمستندات</h2>
+                <p>جميع المستندات والنماذج المتوفرة في التطبيق هي لأغراض إعلامية فقط. لا نتحمل مسؤولية الاستخدام القانوني لهذه المستندات. ننصح باستشارة محترف قانوني قبل استخدام أي نموذج.</p>
+                <div class="warning-box">
+                    <p>⚠️ تنويه: المستندات المقدمة هي نماذج عامة وقد لا تناسب جميع الحالات القانونية.</p>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2><span class="emoji">🌐</span> المحتوى الخارجي</h2>
+                <p>تطبيقنا يعرض محتوى من موقع <strong>molhaka.com</strong>. هذا موقع خارجي لا نتحكم في محتواه أو دقته. استخدامك لهذا الموقع يخضع لشروط الخدمة الخاصة به.</p>
+            </div>
+            
+            <div class="section">
+                <h2><span class="emoji">📥</span> التحميلات</h2>
+                <p>عند تحميل المستندات من تطبيقنا:</p>
+                <ul>
+                    <li>يتم حفظ الملفات في مجلد "كاتب عمومي" داخل مجلد التحميلات بجهازك</li>
+                    <li>أنت وحدك المسؤول عن استخدام هذه الملفات</li>
+                    <li>لا نحتفظ بنسخة من الملفات التي تقوم بتحميلها</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2><span class="emoji">📢</span> الإعلانات</h2>
+                <p>قد يعرض تطبيقنا إعلانات من جهات خارجية. هذه الإعلانات تساعد في استمرارية التطبيق مجاناً. نحن لا نتحكم في محتوى هذه الإعلانات.</p>
+            </div>
+            
+            <div class="section">
+                <h2><span class="emoji">⚖️</span> المسؤولية</h2>
+                <p>نحن نبذل قصارى جهدنا لتقديم خدمة دقيقة وموثوقة، ولكن:</p>
+                <ul>
+                    <li>لا نضمن دقة 100% للمستندات والنماذج</li>
+                    <li>لا نتحمل مسؤولية أي خسائر ناتجة عن استخدام التطبيق</li>
+                    <li>نحن غير مسؤولين عن محتوى المواقع الخارجية</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2><span class="emoji">🛑</span> الاستخدام المقبول</h2>
+                <p>أنت توافق على عدم استخدام التطبيق لأغراض غير قانونية أو ضارة، بما في ذلك:</p>
+                <ul>
+                    <li>انتهاك حقوق الملكية الفكرية</li>
+                    <li>نشر محتوى ضار أو غير قانوني</li>
+                    <li>محاولة اختراق التطبيق أو تعطيله</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2><span class="emoji">🔄</span> التعديلات</h2>
+                <p>نحتفظ بالحق في تعديل أو تحديث هذه الشروط في أي وقت. سنقوم بإشعارك بأي تغييرات جوهرية عبر تحديث التطبيق.</p>
+            </div>
+            
+            <div class="section">
+                <h2><span class="emoji">📧</span> الاتصال بنا</h2>
+                <p>للاستفسارات المتعلقة بشروط الخدمة، يرجى التواصل عبر:</p>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span>📧</span>
+                        <a href="mailto:sarasami19942@gmail.com">sarasami19942@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <span>👤</span>
+                        <span>ADIL AH</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>© 2026 كاتبك الإلكتروني. جميع الحقوق محفوظة.</p>
+            <p>تم التطوير بواسطة <strong>ADIL AH</strong></p>
+        </div>
+    </div>
+
+    <!-- النسخة الفرنسية -->
+    <div id="french-content" class="container" style="display: none;">
+        <div class="header">
+            <h1>Conditions d'Utilisation</h1>
+            <p>Application Kâtibouk Al-Iliktroni</p>
+            <div class="date">Dernière mise à jour: 25 Février 2026</div>
+        </div>
+        
+        <div class="content">
+            <div class="section">
+                <h2><span class="emoji">📋</span> Acceptation des conditions</h2>
+                <p>En utilisant l'application <strong>Kâtibouk Al-Iliktroni</strong>, vous acceptez ces conditions. Si vous n'êtes pas d'accord, veuillez ne pas utiliser l'application.</p>
+            </div>
+            
+            <div class="section">
+                <h2><span class="emoji">📱</span> Description du service</h2>
+                <p>L'application Kâtibouk Al-Iliktroni offre:</p>
+                <ul>
+                    <li>Des modèles et formulaires juridiques prêts à l'emploi</li>
+                    <li>Affichage et ouverture de documents PDF, Word et PowerPoint</li>
+                    <li>Téléchargement de documents sur votre appareil</li>
+                    <li>Affichage de contenu du site molhaka.com via WebView</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2><span class="emoji">👤</span> Comptes utilisateurs</h2>
+                <p>Notre application <strong>ne nécessite pas de création de compte</strong> et ne collecte aucune information personnelle. Vous pouvez utiliser toutes les fonctionnalités sans vous connecter.</p>
+            </div>
+            
+            <div class="section">
+                <h2><span class="emoji">📄</span> Contenu et documents</h2>
+                <p>Tous les documents et modèles disponibles dans l'application sont fournis à titre informatif uniquement. Nous ne sommes pas responsables de l'utilisation légale de ces documents. Consultez un professionnel du droit avant d'utiliser tout modèle.</p>
+                <div class="warning-box">
+                    <p>⚠️ Avertissement: Les documents fournis sont des modèles généraux et peuvent ne pas convenir à toutes les situations juridiques.</p>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2><span class="emoji">🌐</span> Contenu externe</h2>
+                <p>Notre application affiche du contenu du site <strong>molhaka.com</strong>. Il s'agit d'un site externe dont nous ne contrôlons pas le contenu. Votre utilisation de ce site est soumise à ses propres conditions.</p>
+            </div>
+            
+            <div class="section">
+                <h2><span class="emoji">📥</span> Téléchargements</h2>
+                <p>Lors du téléchargement de documents depuis notre application:</p>
+                <ul>
+                    <li>Les fichiers sont enregistrés dans le dossier "كاتب عمومي" dans votre dossier de téléchargements</li>
+                    <li>Vous êtes seul responsable de l'utilisation de ces fichiers</li>
+                    <li>Nous ne conservons pas de copie des fichiers que vous téléchargez</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2><span class="emoji">📢</span> Publicités</h2>
+                <p>Notre application peut afficher des publicités tierces. Ces publicités aident à maintenir l'application gratuite. Nous ne contrôlons pas le contenu de ces publicités.</p>
+            </div>
+            
+            <div class="section">
+                <h2><span class="emoji">⚖️</span> Responsabilité</h2>
+                <p>Nous faisons de notre mieux pour fournir un service précis et fiable, mais:</p>
+                <ul>
+                    <li>Nous ne garantissons pas l'exactitude à 100% des documents et modèles</li>
+                    <li>Nous ne sommes pas responsables des pertes résultant de l'utilisation de l'application</li>
+                    <li>Nous ne sommes pas responsables du contenu des sites externes</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2><span class="emoji">🛑</span> Utilisation acceptable</h2>
+                <p>Vous acceptez de ne pas utiliser l'application à des fins illégales ou nuisibles, notamment:</p>
+                <ul>
+                    <li>Violation des droits de propriété intellectuelle</li>
+                    <li>Publication de contenu nuisible ou illégal</li>
+                    <li>Tentative de piratage ou de perturbation de l'application</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2><span class="emoji">🔄</span> Modifications</h2>
+                <p>Nous nous réservons le droit de modifier ces conditions à tout moment. Les changements importants vous seront notifiés via les mises à jour de l'application.</p>
+            </div>
+            
+            <div class="section">
+                <h2><span class="emoji">📧</span> Contact</h2>
+                <p>Pour toute question concernant ces conditions:</p>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span>📧</span>
+                        <a href="mailto:sarasami19942@gmail.com">sarasami19942@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <span>👤</span>
+                        <span>ADIL AH</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>© 2026 Kâtibouk Al-Iliktroni. Tous droits réservés.</p>
+            <p>Développé par <strong>ADIL AH</strong></p>
+        </div>
+    </div>
+
+    <script>
+        function showArabic() {
+            document.getElementById('arabic-content').style.display = 'block';
+            document.getElementById('french-content').style.display = 'none';
+            document.querySelectorAll('.lang-btn')[0].classList.add('active');
+            document.querySelectorAll('.lang-btn')[1].classList.remove('active');
+        }
+        
+        function showFrench() {
+            document.getElementById('arabic-content').style.display = 'none';
+            document.getElementById('french-content').style.display = 'block';
+            document.querySelectorAll('.lang-btn')[0].classList.remove('active');
+            document.querySelectorAll('.lang-btn')[1].classList.add('active');
+        }
+    </script>
+</body>
+</html>
