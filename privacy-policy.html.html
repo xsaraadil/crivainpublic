@@ -224,7 +224,7 @@
         <div class="header">
             <h1>سياسة الخصوصية</h1>
             <p>تطبيق كاتبك الإلكتروني</p>
-            <div class="date">آخر تحديث: 25 فبراير 2026</div>
+            <div class="date">آخر تحديث: 27 فبراير 2026</div>
         </div>
         
         <div class="content">
@@ -252,19 +252,32 @@
                 <h2><span class="emoji">🔔</span> الأذونات المطلوبة</h2>
                 <p>يطلب تطبيقنا بعض الأذونات لتقديم الخدمة، وهي:</p>
                 <ul>
-                    <li><strong>الإشعارات (POST_NOTIFICATIONS):</strong> لإعلامك عند اكتمال تحميل المستندات. هذه الإشعارات محلية بالكامل ولا ترسل أي بيانات لخوادمنا.</li>
-                    <li><strong>الإنترنت (INTERNET):</strong> لعرض المحتوى من موقع molhaka.com الإلكتروني.</li>
+                    <li><strong>الإشعارات (POST_NOTIFICATIONS):</strong> لإعلامك عند اكتمال تحميل المستندات أو توفر مستجدات. هذه الإشعارات تُرسل عبر خدمة Firebase Cloud Messaging.</li>
+                    <li><strong>الإنترنت (INTERNET):</strong> لعرض المحتوى من موقع molhaka.com الإلكتروني ولتلقي الإشعارات.</li>
                 </ul>
                 <p>يمكنك رفض هذه الأذونات، وسيظل التطبيق يعمل مع فقدان بعض الميزات.</p>
             </div>
             
             <div class="section">
+                <h2><span class="emoji">📨</span> خدمة الإشعارات (Firebase Cloud Messaging)</h2>
+                <p>نستخدم خدمة <strong>Firebase Cloud Messaging (FCM)</strong> من Google لإرسال الإشعارات إلى جهازك. هذه الخدمة قد تجمع بعض المعلومات التقنية مثل:</p>
+                <ul>
+                    <li>🔹 معرّف الجهاز (Device token) اللازم لتوجيه الإشعارات لجهازك تحديداً</li>
+                    <li>🔹 نوع الجهاز وإصدار نظام التشغيل</li>
+                    <li>🔹 معلومات أساسية عن حالة التطبيق</li>
+                </ul>
+                <p>هذه البيانات تُستخدم فقط لتشغيل خدمة الإشعارات ولا تُستخدم لتتبع نشاطك. يمكنك الاطلاع على <a href="https://firebase.google.com/support/privacy" target="_blank" style="color: #018786; text-decoration: underline;">سياسة خصوصية Firebase</a> لمزيد من المعلومات.</p>
+                <p>يمكنك إلغاء الاشتراك في الإشعارات في أي وقت من خلال إعدادات جهازك.</p>
+            </div>
+            
+            <div class="section">
                 <h2><span class="emoji">📱</span> ميزات التطبيق</h2>
-                <p>يوفر تطبيقك الإلكتروني الميزات التالية:</p>
+                <p>يوفر تطبيق كاتبك الإلكتروني الميزات التالية:</p>
                 <ul>
                     <li>✓ عرض وفتح المستندات (PDF, Word, PowerPoint)</li>
                     <li>✓ تحميل المستندات إلى جهازك</li>
                     <li>✓ عرض محتوى من موقع molhaka.com عبر WebView</li>
+                    <li>✓ إشعارات فورية عند توفر مستجدات (عبر Firebase)</li>
                 </ul>
             </div>
             
@@ -280,7 +293,7 @@
             
             <div class="section">
                 <h2><span class="emoji">🔒</span> حماية البيانات</h2>
-                <p>نظراً لأننا لا نجمع أي بيانات، فإننا لا نحتاج إلى تطبيق إجراءات أمنية معقدة. جميع عملياتك تتم محلياً على جهازك.</p>
+                <p>نظراً لأننا لا نجمع أي بيانات، فإننا لا نحتاج إلى تطبيق إجراءات أمنية معقدة. جميع عملياتك تتم محلياً على جهازك. بالنسبة لخدمة Firebase، تتبع Google معايير أمنية عالية لحماية البيانات.</p>
             </div>
             
             <div class="section">
@@ -301,7 +314,7 @@
             <div class="section">
                 <h2><span class="emoji">⚖️</span> التحديثات</h2>
                 <p>قد نقوم بتحديث سياسة الخصوصية هذه من وقت لآخر. سنقوم بإشعارك بأي تغييرات عبر تحديث التطبيق. ننصحك بمراجعة هذه الصفحة دورياً.</p>
-                <p>آخر تحديث: <strong>25 فبراير 2026</strong></p>
+                <p>آخر تحديث: <strong>27 فبراير 2026</strong></p>
             </div>
         </div>
         
@@ -316,7 +329,7 @@
         <div class="header">
             <h1>Politique de Confidentialité</h1>
             <p>Application Kâtibouk Al-Iliktroni</p>
-            <div class="date">Dernière mise à jour: 25 Février 2026</div>
+            <div class="date">Dernière mise à jour: 27 Février 2026</div>
         </div>
         
         <div class="content">
@@ -344,10 +357,22 @@
                 <h2><span class="emoji">🔔</span> Permissions requises</h2>
                 <p>Notre application demande certaines permissions pour fonctionner:</p>
                 <ul>
-                    <li><strong>Notifications (POST_NOTIFICATIONS):</strong> Pour vous informer lorsque le téléchargement de documents est terminé. Ces notifications sont locales et n'envoient aucune donnée à nos serveurs.</li>
-                    <li><strong>Internet (INTERNET):</strong> Pour afficher le contenu du site molhaka.com.</li>
+                    <li><strong>Notifications (POST_NOTIFICATIONS):</strong> Pour vous informer lorsque le téléchargement de documents est terminé ou pour vous tenir informé des mises à jour. Ces notifications sont envoyées via Firebase Cloud Messaging.</li>
+                    <li><strong>Internet (INTERNET):</strong> Pour afficher le contenu du site molhaka.com et recevoir les notifications.</li>
                 </ul>
                 <p>Vous pouvez refuser ces permissions, l'application continuera à fonctionner mais certaines fonctionnalités seront limitées.</p>
+            </div>
+            
+            <div class="section">
+                <h2><span class="emoji">📨</span> Service de notifications (Firebase Cloud Messaging)</h2>
+                <p>Nous utilisons le service <strong>Firebase Cloud Messaging (FCM)</strong> de Google pour envoyer des notifications à votre appareil. Ce service peut collecter certaines informations techniques telles que:</p>
+                <ul>
+                    <li>🔹 Le jeton d'appareil (device token) nécessaire pour acheminer les notifications vers votre appareil</li>
+                    <li>🔹 Le type d'appareil et la version du système d'exploitation</li>
+                    <li>🔹 Informations de base sur l'état de l'application</li>
+                </ul>
+                <p>Ces données sont utilisées uniquement pour le fonctionnement du service de notifications et ne sont pas utilisées pour suivre votre activité. Vous pouvez consulter la <a href="https://firebase.google.com/support/privacy" target="_blank" style="color: #018786; text-decoration: underline;">politique de confidentialité de Firebase</a> pour plus d'informations.</p>
+                <p>Vous pouvez vous désabonner des notifications à tout moment via les paramètres de votre appareil.</p>
             </div>
             
             <div class="section">
@@ -357,6 +382,7 @@
                     <li>✓ Affichage et ouverture de documents (PDF, Word, PowerPoint)</li>
                     <li>✓ Téléchargement de documents sur votre appareil</li>
                     <li>✓ Affichage de contenu du site molhaka.com via WebView</li>
+                    <li>✓ Notifications push pour les mises à jour (via Firebase)</li>
                 </ul>
             </div>
             
@@ -372,7 +398,7 @@
             
             <div class="section">
                 <h2><span class="emoji">🔒</span> Protection des données</h2>
-                <p>Comme nous ne collectons aucune donnée, nous n'avons pas besoin de mesures de sécurité complexes. Toutes vos opérations sont locales sur votre appareil.</p>
+                <p>Comme nous ne collectons aucune donnée, nous n'avons pas besoin de mesures de sécurité complexes. Toutes vos opérations sont locales sur votre appareil. Concernant Firebase, Google applique des normes de sécurité élevées pour protéger les données.</p>
             </div>
             
             <div class="section">
@@ -393,7 +419,7 @@
             <div class="section">
                 <h2><span class="emoji">⚖️</span> Mises à jour</h2>
                 <p>Nous pouvons mettre à jour cette politique de temps à autre. Les modifications vous seront notifiées via les mises à jour de l'application.</p>
-                <p>Dernière mise à jour: <strong>25 Février 2026</strong></p>
+                <p>Dernière mise à jour: <strong>27 Février 2026</strong></p>
             </div>
         </div>
         
